@@ -16,7 +16,7 @@
     "@google/generative-ai": "^0.2.1",
     "@hookform/resolvers": "^4.1.0",
     "@radix-ui/react-menubar": "^1.1.6",
-    "@supabase/supabase-js": "^2.48.1",
+    "@supabase/supabase-js": "^2.90.1",
     "@tanstack/react-query": "^5.66.7",
     "@testing-library/jest-dom": "^6.6.3",
     "@testing-library/react": "^16.2.0",
@@ -45,7 +45,7 @@
     "zod": "^3.24.2"
   },
   "devDependencies": {
-    "@playwright/test": "^1.50.1",
+    "@playwright/test": "^1.57.0",
     "@tailwindcss/typography": "^0.5.16",
     "@types/canvas-confetti": "^1.6.4",
     "@types/node": "^20.11.24",
@@ -61,6 +61,6 @@
     "postcss": "^8.4.35",
     "tailwindcss": "^3.4.1",
     "typescript": "^5.2.2",
-    "vite": "^5.1.4"
+    "vite": "^5.4.21"
   }
 }
